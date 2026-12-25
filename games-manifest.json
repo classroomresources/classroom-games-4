@@ -34,5 +34,41 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/1-on-1-basketball/",
   "expected_files": 8,
   "expected_bytes": 27163267
+ },
+ {
+  "slug": "push-the-square",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/push-the-square/",
+  "expected_files": 12,
+  "expected_bytes": 29780553
+ },
+ {
+  "slug": "blocky-world",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/blocky-world/",
+  "expected_files": 9,
+  "expected_bytes": 40564046
+ },
+ {
+  "slug": "car-parking-challenge",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/car-parking-challenge/",
+  "expected_files": 8,
+  "expected_bytes": 9130737
+ },
+ {
+  "slug": "blocky-snakes",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/blocky-snakes/",
+  "expected_files": 10,
+  "expected_bytes": 11315567
+ },
+ {
+  "slug": "ping-pong-chaos",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/ping-pong-chaos/",
+  "expected_files": 10,
+  "expected_bytes": 8422051
+ },
+ {
+  "slug": "4-wheel-madness",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/4-wheel-madness/",
+  "expected_files": 8,
+  "expected_bytes": 29246377
  }
 ]
