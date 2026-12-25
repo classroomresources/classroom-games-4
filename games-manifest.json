@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "red-ball-4",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/red-ball-4/",
+  "expected_files": 8,
+  "expected_bytes": 37027756
+ },
+ {
+  "slug": "dragon-ball-devolution",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/dragon-ball-devolution/",
+  "expected_files": 8,
+  "expected_bytes": 33224895
+ },
+ {
+  "slug": "telekinesis-quest",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/telekinesis-quest/",
+  "expected_files": 11,
+  "expected_bytes": 31843823
+ },
+ {
+  "slug": "traffic-tour",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/traffic-tour/",
+  "expected_files": 14,
+  "expected_bytes": 65054985
+ },
+ {
+  "slug": "football-blast",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/football-blast/",
+  "expected_files": 14,
+  "expected_bytes": 65728161
+ },
+ {
+  "slug": "1-on-1-basketball",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/1-on-1-basketball/",
+  "expected_files": 8,
+  "expected_bytes": 27163267
+ }
+]
