@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+<meta name="robots" content="noindex, follow">
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Unity WebGL Player | Slope Plus</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <style>html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#000 url('catalog-cover.webp') center / cover no-repeat}#gameContainer canvas{visibility:hidden}#gameContainer{background:transparent !important}</style>
+    <script src="TemplateData/UnityProgress.js"></script>
+    <script src="Build/UnityLoader.js"></script>
+    <script>
+        var json = {
+            companyName: "Slope Plus",
+            productName: "Slope Plus",
+            dataUrl: "Build/WEB1.2.1.data.unityweb",
+            wasmCodeUrl: "Build/WEB1.2.1.wasm.code.unityweb",
+            wasmFrameworkUrl: "Build/WEB1.2.1.wasm.framework.unityweb",
+            TOTAL_MEMORY: 268435456,
+            graphicsAPI: ["WebGL 2.0", "WebGL 1.0"],
+            webglContextAttributes: {
+                preserveDrawingBuffer: false
+            },
+            splashScreenStyle: "Dark",
+            backgroundColor: "#000000"
+        };
+        var blob = new Blob([JSON.stringify(json)], {
+            type: 'application/json'
+        });
+        var blobUrl = URL.createObjectURL(blob);
+        UnityLoader.instantiate("gameContainer", json, {
+            onProgress: function (instance, progress) {
+                UnityProgress(instance, progress);
+                if (progress == 1) {
+                    var c = document.querySelector("#gameContainer canvas");
+                    if (c) c.style.visibility = "visible";
+                }
+            },
+            url: blobUrl
+        });
+    </script>
+</head>
+
+<body>
+    <div class="webgl-content">
+        <div id="gameContainer" style="width: 900px; height: 600px"></div>
+    </div>
+</body>
+
+</html>
