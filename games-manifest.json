@@ -70,5 +70,53 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/4-wheel-madness/",
   "expected_files": 8,
   "expected_bytes": 29246377
+ },
+ {
+  "slug": "drift-hunters",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/drift-hunters/",
+  "expected_files": 8,
+  "expected_bytes": 6368584
+ },
+ {
+  "slug": "happy-wheels",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/happy-wheels/",
+  "expected_files": 6,
+  "expected_bytes": 32037090
+ },
+ {
+  "slug": "angry-birds-2",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/angry-birds-2/",
+  "expected_files": 5,
+  "expected_bytes": 277140
+ },
+ {
+  "slug": "solar-smash",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/solar-smash/",
+  "expected_files": 11,
+  "expected_bytes": 56316987
+ },
+ {
+  "slug": "pac-man",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/pac-man/",
+  "expected_files": 5,
+  "expected_bytes": 154092
+ },
+ {
+  "slug": "minesweeper-plus",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/minesweeper-plus/",
+  "expected_files": 2,
+  "expected_bytes": 4727
+ },
+ {
+  "slug": "archery-world-tour",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/archery-world-tour/",
+  "expected_files": 15,
+  "expected_bytes": 764734
+ },
+ {
+  "slug": "basket-battle",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/basket-battle/",
+  "expected_files": 7,
+  "expected_bytes": 22983
  }
 ]
