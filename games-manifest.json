@@ -118,5 +118,47 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/basket-battle/",
   "expected_files": 7,
   "expected_bytes": 22983
+ },
+ {
+  "slug": "stack",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/stack/",
+  "expected_files": 6,
+  "expected_bytes": 786618
+ },
+ {
+  "slug": "woodoku",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/woodoku/",
+  "expected_files": 3,
+  "expected_bytes": 45939
+ },
+ {
+  "slug": "tube-jumpers",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/tube-jumpers/",
+  "expected_files": 10,
+  "expected_bytes": 6345617
+ },
+ {
+  "slug": "awesome-tanks-2",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/awesome-tanks-2/",
+  "expected_files": 6,
+  "expected_bytes": 35015220
+ },
+ {
+  "slug": "escape-road-2",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/escape-road-2/",
+  "expected_files": 13,
+  "expected_bytes": 1100672
+ },
+ {
+  "slug": "slope-plus",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/slope-plus/",
+  "expected_files": 14,
+  "expected_bytes": 33579704
+ },
+ {
+  "slug": "2048-snake",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/2048-snake/",
+  "expected_files": 3,
+  "expected_bytes": 1445973
  }
 ]
