@@ -160,5 +160,41 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/2048-snake/",
   "expected_files": 3,
   "expected_bytes": 1445973
+ },
+ {
+  "slug": "core-ball",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/core-ball/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "sandbox",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/sandbox/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "achievement-unlocked-3",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/achievement-unlocked-3/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "elastic-face",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/elastic-face/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "bit-planes",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bit-planes/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "exo",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/exo/",
+  "expected_files": 0,
+  "expected_bytes": 0
  }
 ]
