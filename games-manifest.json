@@ -196,5 +196,35 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/exo/",
   "expected_files": 0,
   "expected_bytes": 0
+ },
+ {
+  "slug": "google-feud",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/google-feud/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "helicopter",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/helicopter/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "high-heels",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/high-heels/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "spacebar-clicker",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/spacebar-clicker/",
+  "expected_files": 0,
+  "expected_bytes": 0
+ },
+ {
+  "slug": "hex-empire",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/hex-empire/",
+  "expected_files": 0,
+  "expected_bytes": 0
  }
 ]
